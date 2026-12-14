@@ -1,0 +1,6 @@
+{
+  "name": "StockFlow — CosmoTech SaaS",
+  "description": "Telefon va aksessuarlar do'konlari uchun ko'p ijarachili ombor, IMEI nazorati, UZS/USD valyuta va savdo boshqaruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
